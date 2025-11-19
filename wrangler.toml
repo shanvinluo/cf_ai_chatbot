@@ -1,0 +1,14 @@
+name = "cloudflare-ai-chat"
+main = "src/index.mjs"
+compatibility_date = "2024-11-01"
+
+[ai]
+binding = "AI" # available as env.AI
+
+[[durable_objects.bindings]]
+name = "CHAT_SESSIONS"
+class_name = "ChatSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatSession"]

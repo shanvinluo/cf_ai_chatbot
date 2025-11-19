@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log
+pnpm-lock.yaml
+yarn.lock
+
+# Wrangler logs / dev artifacts
+.wrangler/
+
+# VSCode
+.vscode/
+
+# Environment files
+.env
+*.local
+
+# MacOS junk
+.DS_Store
